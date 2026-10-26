@@ -11,7 +11,7 @@ Qual problema ele resolve? <br>
 Resolve o problema da falta de dados empíricos e padronizados para escolher a melhor solução de código para um cenário específico.
 Em vez de basear a escolha de um algoritmo em suposições ou apenas na análise teórica, o framework fornece métricas exatas e reproduzíveis de como o código se comporta no mundo real.
 
-O que é necessãrio saber antes de usar? 
+O que é necessário saber antes de usar? 
 
 * JavaScript básico: funções, arrays, objetos e módulos;
 * Noção de algoritmo: saber o que é ordenar ou buscar em uma lista;
