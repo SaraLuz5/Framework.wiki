@@ -2,7 +2,7 @@
 
 O que é o Benchy?
 
-Benchy é um framework de comparação de algoritmos e medição de desempenho (Benchmarking Framework) que facilita a comparação de soluções para o mesmo problema, medindo: <br> tempo de execução  e quantidade de operações. <br>
+Benchy é um framework de comparação de algoritmos e medição de desempenho (Benchmarking Framework) que facilita a comparação de soluções para o mesmo problema, medindo:** tempo de execução  e quantidade de operações.**
 Com ele, é possível comparar algoritmos de ordenação, busca ou processamento
 de matrizes.
 Usando a linguagem de programação JavaScript.
