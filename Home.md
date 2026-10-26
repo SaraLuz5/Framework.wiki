@@ -8,8 +8,8 @@ matrizes usando JavaScript. Siga o sumário abaixo:
 
 # Sumário
 
-1- [[Visão Geral]] - O que é este framework e pra que serve?
-2- [[Arquitetura]] - Como o framework funciona por dentro?
-3- [[Instalação e Setup]] - Guia de instalação rápida
-4- [[Tutorial Prático]] - Pontos importantes
-5- [[Análise Crítica]] - Vale a pena usar?
+1- [[Visão Geral]] - O que é este framework e pra que serve? <br>
+2- [[Arquitetura]] - Como o framework funciona por dentro? <br>
+3- [[Instalação e Setup]] - Guia de instalação rápida <br>
+4- [[Tutorial Prático]] - Pontos importantes <br>
+5- [[Análise Crítica]] - Vale a pena usar? <br>
