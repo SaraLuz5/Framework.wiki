@@ -1,5 +1,5 @@
-**# Como o Benchy funciona?** <br>
-**## O Benchy funciona como uma corrida de atletas com cronometrista <br>**
+**Como o Benchy funciona?** <br>
+**O Benchy funciona como uma corrida de atletas com cronometrista <br>**
 
 - Os **atletas** são os algoritmos.
 - A **pista** é o conjunto de dados de teste.
@@ -9,7 +9,7 @@
 Todos correm na mesma pista, com cópias idênticas dos dados. Assim a comparação é justa.
 
 
- ### Esquema
+ **Esquema** 
 ```
 ┌──────────────────────────┐   ┌──────────────────────────┐
 │ App 1: Ordenação:        │   │ App 2: Buscas:           │
@@ -50,7 +50,7 @@ Todos correm na mesma pista, com cópias idênticas dos dados. Assim a comparaç
 ```
 As aplicações fornecem os algoritmos e a configuração. O núcleo faz todo o resto.
 
-**## Os 3 conceitos mais importantes**
+**Os 3 conceitos mais importantes**
 
 1. Núcleo separado da aplicação
 O núcleo não sabe nada sobre ordenação ou busca. Ele só sabe: “receba algoritmos, rode com dados, meça e calcule estatísticas”. Quem fornece os algoritmos e o problema é a aplicação. Por isso o mesmo núcleo serve para qualquer problema.
