@@ -5,7 +5,7 @@
 - A **pista** é o conjunto de dados de teste.
 - A **ficha de inscrição** é o arquivo JSON: quem corre, em qual pista e quantas voltas.
 - O **cronometrista** é o Benchy, que mede cada volta.
-- O **placar** mostra média, mediana, melhor e pior tempo de cada atleta.
+- O **placar** mostra média, mediana, melhor e pior tempo de cada atleta. <br>
 Todos correm na mesma pista, com cópias idênticas dos dados. Assim a comparação é justa.
 
 
