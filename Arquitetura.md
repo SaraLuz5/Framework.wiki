@@ -45,7 +45,7 @@ Todos correm na mesma pista, com cópias idênticas dos dados. Assim a comparaç
                   └─────────┬──────────┘
                             ▼
                   ┌────────────────────┐
-                  │ Saída no console   │  tabela comparativa <br>
+                  │ Saída no console   │  tabela comparativa 
                   └────────────────────┘
 ```
 As aplicações fornecem os algoritmos e a configuração. O núcleo faz todo o resto.
