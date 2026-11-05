@@ -1,15 +1,15 @@
-**Como o Benchy funciona?** <br>
-**O Benchy funciona como uma corrida de atletas com cronometrista <br>**
+# Como o Benchy funciona? 
+O Benchy funciona como uma corrida de atletas com cronometrista:
 
 - Os **atletas** são os algoritmos.
 - A **pista** é o conjunto de dados de teste.
 - A **ficha de inscrição** é o arquivo JSON: quem corre, em qual pista e quantas voltas.
 - O **cronometrista** é o Benchy, que mede cada volta.
-- O **placar** mostra média, mediana, melhor e pior tempo de cada atleta. <br>
+- O **placar** mostra média, mediana, melhor e pior tempo de cada atleta.
+
 Todos correm na mesma pista, com cópias idênticas dos dados. Assim a comparação é justa.
 
-
- **Esquema** 
+ ### Esquema
 ```
 ┌──────────────────────────┐   ┌──────────────────────────┐
 │ App 1: Ordenação:        │   │ App 2: Buscas:           │
@@ -50,12 +50,14 @@ Todos correm na mesma pista, com cópias idênticas dos dados. Assim a comparaç
 ```
 As aplicações fornecem os algoritmos e a configuração. O núcleo faz todo o resto.
 
-**Os 3 conceitos mais importantes**
+## Os 3 conceitos mais importantes
 
-1. Núcleo separado da aplicação <br>
+### 1. Núcleo separado da aplicação
+
 O núcleo não sabe nada sobre ordenação ou busca. Ele só sabe: “receba algoritmos, rode com dados, meça e calcule estatísticas”. Quem fornece os algoritmos e o problema é a aplicação. Por isso o mesmo núcleo serve para qualquer problema.
 
-2. Algoritmos como peças intercambiáveis. <br>
+### 2. Algoritmos como peças intercambiáveis
+
 Cada algoritmo é registrado com nome, descrição e função de execução.
 ```js
 registrar({
@@ -66,7 +68,8 @@ registrar({
 ```
 Todos seguem a mesma regra (recebem a entrada e devolvem o resultado), então o núcleo troca um pelo outro sem mudar nada.
 
-3. Configuração externa em JSON <br>
+### 3. Configuração externa em JSON
+
 O experimento é descrito em um arquivo, sem mexer no código:
 
 ```json
@@ -77,4 +80,5 @@ O experimento é descrito em um arquivo, sem mexer no código:
   "repeticoes": 10
 }
 ```
+
 [[voltar|home]]
