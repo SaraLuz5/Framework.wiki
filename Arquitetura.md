@@ -66,7 +66,7 @@ registrar({
 ```
 Todos seguem a mesma regra (recebem a entrada e devolvem o resultado), então o núcleo troca um pelo outro sem mudar nada.
 
-3. Configuração externa em JSON
+3. Configuração externa em JSON <br>
 O experimento é descrito em um arquivo, sem mexer no código:
 
 ```json
