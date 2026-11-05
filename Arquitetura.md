@@ -52,10 +52,10 @@ As aplicações fornecem os algoritmos e a configuração. O núcleo faz todo o 
 
 **Os 3 conceitos mais importantes**
 
-1. Núcleo separado da aplicação
+1. Núcleo separado da aplicação <br>
 O núcleo não sabe nada sobre ordenação ou busca. Ele só sabe: “receba algoritmos, rode com dados, meça e calcule estatísticas”. Quem fornece os algoritmos e o problema é a aplicação. Por isso o mesmo núcleo serve para qualquer problema.
 
-2. Algoritmos como peças intercambiáveis (padrão Strategy)
+2. Algoritmos como peças intercambiáveis. <br>
 Cada algoritmo é registrado com nome, descrição e função de execução.
 ```js
 registrar({
