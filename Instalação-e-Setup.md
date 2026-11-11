@@ -1,115 +1,102 @@
-# Instalação e Setup
+# Guia de instalação rápida do **Benchy**!
 
 ## 1. Requisitos
 
 | Item | Função | Obrigatório |
-|------|--------|-------------|
-| **Navegador moderno** (Chrome, Edge, Firefox ou Safari atualizados) | Executa o Benchy | Sim |
-| **Editor de texto** (VS Code) | Edita o arquivo de configuração | Sim |
-| **Git** | Baixa o projeto pelo repositório | Não, dá para baixar o ZIP |
+|---|---|---|
+| Navegador moderno (Chrome, Edge, Firefox ou Safari atualizados) | Executa o Benchy | Sim |
+| Editor de texto (VS Code) | Editar arquivos JSON fora da tela | Não |
+| Git | Baixa o projeto pelo repositório | Não, dá para baixar o ZIP |
 
 > [!NOTE]
-> O Benchy não depende de nenhum programa além do navegador. Todo o processamento (geração de dados, execução, cronometragem e estatísticas) acontece no próprio navegador.
-
----
+> O Benchy não depende de nenhum programa além do navegador. Geração de dados, execução, cronometragem e estatísticas acontecem no próprio navegador.
 
 ## 2. Baixando o projeto
 
-###  Arquivo ZIP 
-
-1. Acesse o repositório em `<URL-DO-REPOSITÓRIO>`.
-2. Clique em **Code → Download ZIP**.
-3. Extraia a pasta onde preferir.
-
+1. Acesse o repositório em [benchy](https://github.com/SaraLuz5/Framework).
+2. Clique em **Code → Download ZIP** (ou baixe o arquivo `benchy.zip`).
+2. Extraia a pasta onde preferir.
 
 ## 3. Estrutura de pastas
 
 ```
 benchy/
-├── index.html        ← página principal (abra este arquivo)
-├── style.css         ← aparência
-├── config.js         ← configuração do experimento
-├── nucleo/           ← carregador, registro, gerador, executor, estatísticas
-└── apps/             ← aplicações de ordenação e buscas
+├── index.html           ← página principal (abra este arquivo)
+├── nucleo/benchy.js     ← núcleo: registro, gerador, executor, estatísticas
+├── aplicacoes/          ← ordenacao.js e buscas.js
+├── configs/             ← exemplos de experimentos em JSON
+└── testes/              ← testes.html e testes.js
 ```
 
 | Pasta ou arquivo | Papel |
 |---|---|
-| `nucleo/` | Código que roda qualquer experimento, sem saber nada sobre o problema |
-| `apps/` | Algoritmos de cada aplicação, registrados com nome, descrição e função |
-| `config.js` | Descreve o experimento: algoritmos, tamanhos, tipos de dados e repetições |
-
----
+| `nucleo/` | Roda qualquer experimento, sem saber nada sobre o problema |
+| `aplicacoes/` | Algoritmos de cada aplicação, registrados com nome, descrição e função |
+| `configs/` | Experimentos prontos, que você pode carregar ou copiar |
 
 ## 4. Executando pela primeira vez
 
 1. Abra a pasta do projeto.
-2. Dê um **duplo clique** em `index.html`. O Benchy abre no navegador.
-3. Clique em **Executar** (ajuste conforme a sua interface).
-4. A tabela comparativa aparece na tela, com média, mediana, melhor e pior tempo de cada algoritmo.
+2. Dê um duplo clique em `index.html`.
+3. Clique em **Exemplo: ordenação**.
+4. Clique em **▶ Executar**.
+5. A tabela mostra média, mediana, mínimo e máximo (em ms) de cada algoritmo, para cada tamanho e tipo de dado.
 
 > [!TIP]
-> Para ver detalhes da execução, abra o console do navegador com a tecla **F12**.
+> Para trocar de aplicação, clique em **Exemplo: buscas** e execute de novo.
 
----
+## 5. Configurando o experimento
 
-## 5. Configuração sem Node.js
+A configuração é um JSON, editado na caixa de texto da página ou carregado de um arquivo:
 
-Navegadores bloqueiam a leitura de arquivos `.json` quando a página é aberta por duplo clique (endereço `file://`). Há duas soluções.
-
-### 5.1 Arquivo `config.js` (recomendada)
-
-Guarde a configuração em JavaScript. O conteúdo é o mesmo do JSON, só muda a extensão:
-
-```javascript
-const config = {
-  algoritmos: ["bubbleSort", "quickSort"],
-  tamanhos: [100, 1000, 10000],
-  tiposDeDados: ["aleatorio", "ordenado", "invertido"],
-  repeticoes: 10
-};
+```json
+{
+  "problema": "ordenacao",
+  "algoritmos": ["bubbleSort", "quickSort"],
+  "tamanhos": [100, 1000, 5000],
+  "tiposDeDados": ["aleatorio", "ordenado", "invertido"],
+  "repeticoes": 10,
+  "semente": 42
+}
 ```
 
-Edite os valores, salve e atualize a página com **F5**.
-
-### 5.3 Campos da configuração
+- **Editar na tela:** altere o texto e clique em **▶ Executar**.
+- **Carregar arquivo:** clique em **📂 Carregar arquivo .json** e escolha um arquivo, como os da pasta `configs/`.
 
 | Campo | Tipo | Descrição |
 |---|---|---|
-| `algoritmos` | lista de textos | Nomes dos algoritmos que vão competir |
-| `tamanhos` | lista de números | Quantidade de elementos de cada teste |
+| `problema` | texto | `ordenacao` ou `buscas` |
+| `algoritmos` | lista de textos | Pelo menos 2 algoritmos registrados para esse problema |
+| `tamanhos` | lista de inteiros | Quantidade de elementos de cada teste |
 | `tiposDeDados` | lista de textos | `aleatorio`, `ordenado` ou `invertido` |
-| `repeticoes` | número | Quantas vezes cada teste é repetido |
-
----
+| `repeticoes` | inteiro | De 1 a 1000 |
+| `semente` | inteiro (opcional) | Deixa os dados aleatórios reproduzíveis |
 
 ## 6. Verificando a instalação
 
-A instalação está correta quando:
-
-- [x] A página carrega sem mensagens de erro em vermelho.
-- [x] Depois de clicar em **Executar**, aparece uma linha na tabela para cada algoritmo.
-- [x] O console (F12) não mostra erros.
+- [ ] A página carrega sem mensagens em vermelho.
+- [ ] Após **▶ Executar**, a tabela mostra uma linha por algoritmo em cada combinação de tamanho e tipo.
+- [ ] Ao abrir `testes/testes.html`, aparece "Todos os testes passaram."
 
 Resultado esperado (valores ilustrativos):
 
-| Algoritmo | Média (ms) | Mediana (ms) | Mínimo (ms) | Máximo (ms) |
-|---|---|---|---|---|
-| bubbleSort | ... | ... | ... | ... |
-| quickSort | ... | ... | ... | ... |
-
----
+| Algoritmo | Tamanho | Dados | Média (ms) | Mediana (ms) | Mínimo (ms) | Máximo (ms) |
+|---|---|---|---|---|---|---|
+| bubbleSort | 1000 | aleatorio | ... | ... | ... | ... |
+| quickSort | 1000 | aleatorio | ... | ... | ... | ... |
 
 ## 7. Problemas comuns
 
 | Sintoma | Causa provável | Solução |
 |---|---|---|
-| Página em branco | Arquivo no caminho errado | Abra o console (F12) e leia a mensagem de erro |
-| `Failed to fetch` ou erro de CORS | Página aberta com duplo clique tentando ler `.json` | Use a Opção A (`config.js`) ou o Live Server |
-| Erro ao usar `import` | Módulos JavaScript exigem servidor local | Use o Live Server ou carregue os arquivos com `<script>` |
+| Mensagem vermelha "Configuração inválida" | Campo faltando ou valor errado no JSON | Leia a lista de erros e corrija o campo indicado |
+| "JSON inválido" | Vírgula sobrando ou aspas faltando | Confira a sintaxe do JSON |
+| Página em branco | Arquivos fora da estrutura de pastas | Mantenha as pastas como na seção 3 |
 | A aba trava durante o teste | Tamanho grande demais para o algoritmo | Reduza `tamanhos` ou `repeticoes` |
-| Tempos diferentes a cada execução | Outras abas e limites de precisão do navegador | Feche outras abas, mantenha a aba em primeiro plano e aumente as repetições |
+| Tempos diferentes a cada execução | Outras abas abertas e limite de precisão do navegador | Feche outras abas e aumente `repeticoes` |
+| Tempo `0.0000` | Algoritmo rápido demais para o relógio do navegador | Aumente os `tamanhos` |
 
 > [!WARNING]
-> O navegador limita a precisão de `performance.now()` por segurança e pode desacelerar abas em segundo plano. Para resultados confiáveis, use tamanhos que levem pelo menos alguns milissegundos e várias repetições.
+> O navegador limita a precisão de `performance.now()` e pode desacelerar abas em segundo plano. Para resultados confiáveis, mantenha a aba em primeiro plano, use tamanhos que levem alguns milissegundos e várias repetições.
 
+[
