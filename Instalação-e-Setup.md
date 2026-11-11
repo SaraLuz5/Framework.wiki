@@ -42,8 +42,7 @@ benchy/
 4. Clique em **▶ Executar**.
 5. A tabela mostra média, mediana, mínimo e máximo (em ms) de cada algoritmo, para cada tamanho e tipo de dado.
 
-> [!TIP]
-> Para trocar de aplicação, clique em **Exemplo: buscas** e execute de novo.
+_Para trocar de aplicação, clique em **Exemplo: buscas** e execute de novo._
 
 ## 5. Configurando o experimento
 
