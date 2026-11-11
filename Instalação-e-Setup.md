@@ -72,9 +72,9 @@ A configuração é um JSON, editado na caixa de texto da página ou carregado d
 
 ## 6. Verificando a instalação
 
-- A página carrega sem mensagens em vermelho.
-- Após **Executar**, a tabela mostra uma linha por algoritmo em cada combinação de tamanho e tipo.
-- Ao abrir `testes/testes.html`, aparece "Todos os testes passaram."
+*  A página carrega sem mensagens em vermelho.
+*  Após **Executar**, a tabela mostra uma linha por algoritmo em cada combinação de tamanho e tipo.
+* Ao abrir `testes/testes.html`, aparece "Todos os testes passaram."
 
 Resultado esperado (valores ilustrativos):
 
