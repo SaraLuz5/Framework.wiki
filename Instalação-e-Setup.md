@@ -8,8 +8,7 @@
 | Editor de texto (VS Code) | Editar arquivos JSON fora da tela | Não |
 | Git | Baixa o projeto pelo repositório | Não, dá para baixar o ZIP |
 
-> [!NOTE]
-> O Benchy não depende de nenhum programa além do navegador. Geração de dados, execução, cronometragem e estatísticas acontecem no próprio navegador.
+_O Benchy não depende de nenhum programa além do navegador. Geração de dados, execução, cronometragem e estatísticas acontecem no próprio navegador._
 
 ## 2. Baixando o projeto
 
@@ -60,7 +59,7 @@ A configuração é um JSON, editado na caixa de texto da página ou carregado d
 ```
 
 - **Editar na tela:** altere o texto e clique em **▶ Executar**.
-- **Carregar arquivo:** clique em **📂 Carregar arquivo .json** e escolha um arquivo, como os da pasta `configs/`.
+- **Carregar arquivo:** clique em **Carregar arquivo .json** e escolha um arquivo, como os da pasta `configs/`.
 
 | Campo | Tipo | Descrição |
 |---|---|---|
@@ -74,7 +73,7 @@ A configuração é um JSON, editado na caixa de texto da página ou carregado d
 ## 6. Verificando a instalação
 
 - [ ] A página carrega sem mensagens em vermelho.
-- [ ] Após **▶ Executar**, a tabela mostra uma linha por algoritmo em cada combinação de tamanho e tipo.
+- [ ] Após **Executar**, a tabela mostra uma linha por algoritmo em cada combinação de tamanho e tipo.
 - [ ] Ao abrir `testes/testes.html`, aparece "Todos os testes passaram."
 
 Resultado esperado (valores ilustrativos):
@@ -95,7 +94,7 @@ Resultado esperado (valores ilustrativos):
 | Tempos diferentes a cada execução | Outras abas abertas e limite de precisão do navegador | Feche outras abas e aumente `repeticoes` |
 | Tempo `0.0000` | Algoritmo rápido demais para o relógio do navegador | Aumente os `tamanhos` |
 
-> [!WARNING]
-> O navegador limita a precisão de `performance.now()` e pode desacelerar abas em segundo plano. Para resultados confiáveis, mantenha a aba em primeiro plano, use tamanhos que levem alguns milissegundos e várias repetições.
+
+_O navegador limita a precisão de `performance.now()` e pode desacelerar abas em segundo plano. Para resultados confiáveis, mantenha a aba em primeiro plano, use tamanhos que levem alguns milissegundos e várias repetições._
 
 [[voltar|home]]
