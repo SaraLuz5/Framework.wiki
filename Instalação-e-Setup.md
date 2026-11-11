@@ -4,7 +4,7 @@
 
 | Item | Função | Obrigatório |
 |------|--------|-------------|
-| **Navegador moderno**(Chrome, Edge, Firefox ou Safari atualizados) | Executa o Benchy | Sim |
+| **Navegador moderno** (Chrome, Edge, Firefox ou Safari atualizados) | Executa o Benchy | Sim |
 | **Editor de texto** (VS Code) | Edita o arquivo de configuração | Sim |
 | **Extensão Live Server** do VS Code | Abre o projeto em um servidor local | Não, só para carregar `config.json` |
 | **Git** | Baixa o projeto pelo repositório | Não, dá para baixar o ZIP |
