@@ -38,7 +38,7 @@ benchy/
 1. Abra a pasta do projeto.
 2. Dê um duplo clique em `index.html`.
 3. Clique em **Exemplo: ordenação**.
-4. Clique em **▶ Executar**.
+4. Clique em **Executar**.
 5. A tabela mostra média, mediana, mínimo e máximo (em ms) de cada algoritmo, para cada tamanho e tipo de dado.
 
 _Para trocar de aplicação, clique em **Exemplo: buscas** e execute de novo._
