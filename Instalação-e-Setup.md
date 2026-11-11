@@ -6,7 +6,6 @@
 |------|--------|-------------|
 | **Navegador moderno** (Chrome, Edge, Firefox ou Safari atualizados) | Executa o Benchy | Sim |
 | **Editor de texto** (VS Code) | Edita o arquivo de configuração | Sim |
-| **Extensão Live Server** do VS Code | Abre o projeto em um servidor local | Não, só para carregar `config.json` |
 | **Git** | Baixa o projeto pelo repositório | Não, dá para baixar o ZIP |
 
 > [!NOTE]
@@ -24,9 +23,6 @@
 
 
 ## 3. Estrutura de pastas
-
-> [!IMPORTANT]
-> A estrutura abaixo é um exemplo. Ajuste-a conforme o seu projeto.
 
 ```
 benchy/
@@ -61,7 +57,7 @@ benchy/
 
 Navegadores bloqueiam a leitura de arquivos `.json` quando a página é aberta por duplo clique (endereço `file://`). Há duas soluções.
 
-### 5.1 Opção A: arquivo `config.js` (recomendada)
+### 5.1 Arquivo `config.js` (recomendada)
 
 Guarde a configuração em JavaScript. O conteúdo é o mesmo do JSON, só muda a extensão:
 
@@ -75,13 +71,6 @@ const config = {
 ```
 
 Edite os valores, salve e atualize a página com **F5**.
-
-### 5.2 Opção B: `config.json` com Live Server
-
-1. No VS Code, instale a extensão **Live Server**.
-2. Clique com o botão direito em `index.html`.
-3. Escolha **Open with Live Server**.
-4. A página abre em `http://localhost:5500` e a leitura do JSON funciona.
 
 ### 5.3 Campos da configuração
 
@@ -124,15 +113,3 @@ Resultado esperado (valores ilustrativos):
 > [!WARNING]
 > O navegador limita a precisão de `performance.now()` por segurança e pode desacelerar abas em segundo plano. Para resultados confiáveis, use tamanhos que levem pelo menos alguns milissegundos e várias repetições.
 
----
-
-## 8. Ver também
-
-- [[Como o Benchy funciona]]
-- [[Configuração do experimento]]
-- [[Criando um novo algoritmo]]
-- [[Interpretando os resultados]]
-
----
-
-**Categorias:** Guias · Instalação · Iniciantes
