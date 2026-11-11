@@ -16,19 +16,12 @@
 
 ## 2. Baixando o projeto
 
-### Opção A: arquivo ZIP (mais simples)
+###  Arquivo ZIP 
 
 1. Acesse o repositório em `<URL-DO-REPOSITÓRIO>`.
 2. Clique em **Code → Download ZIP**.
 3. Extraia a pasta onde preferir.
 
-### Opção B: Git
-
-```bash
-git clone <URL-DO-REPOSITÓRIO>
-```
-
----
 
 ## 3. Estrutura de pastas
 
