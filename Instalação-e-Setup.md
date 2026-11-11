@@ -58,7 +58,7 @@ A configuração é um JSON, editado na caixa de texto da página ou carregado d
 }
 ```
 
-- **Editar na tela:** altere o texto e clique em **▶ Executar**.
+- **Editar na tela:** altere o texto e clique em **Executar**.
 - **Carregar arquivo:** clique em **Carregar arquivo .json** e escolha um arquivo, como os da pasta `configs/`.
 
 | Campo | Tipo | Descrição |
