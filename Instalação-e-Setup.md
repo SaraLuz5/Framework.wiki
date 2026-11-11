@@ -16,8 +16,6 @@ _O Benchy não depende de nenhum programa além do navegador. Geração de dados
 2. Clique em **Code → Download ZIP** (ou baixe o arquivo `benchy.zip`).
 2. Extraia a pasta onde preferir.
 
-_A pasta extraída pode se chamar `Framework-main`. O nome não importa, desde que `index.html` fique ao lado das pastas `nucleo/`, `aplicacoes/` e `configs/`._
-
 ## 3. Estrutura de pastas
 
 ```
