@@ -2,7 +2,7 @@
  
 Nesta etapa você vai rodar o seu primeiro experimento no **Benchy** usando a página **`index.html`**. Você não precisa escrever código nem criar arquivos: basta abrir a página, escolher uma configuração e clicar em **Executar**. Não precisa instalar nada. Tudo roda no navegador.
 
-## Passo 1: Abra o index.html
+## Passo 1: Abra o 'index.html'
  
 Abra o index.html no seu navegador. Ele já vem com uma configuração pronta, escrita no campo de texto da seção **1. Configuração (JSON)**:
  
