@@ -1,6 +1,6 @@
 # 4 - Tutorial Prático: Meu Primeiro Projeto (Hello World)
  
-Nesta etapa você vai rodar o seu primeiro experimento no **Benchy** usando a página **`index.html`**. Você não precisa escrever código nem criar arquivos: basta abrir a página, escolher uma configuração e clicar em **Executar**. Não precisa instalar nada, nem Node.js. Tudo roda no navegador.
+Nesta etapa você vai rodar o seu primeiro experimento no **Benchy** usando a página **`index.html`**. Você não precisa escrever código nem criar arquivos: basta abrir a página, escolher uma configuração e clicar em **Executar**. Não precisa instalar nada. Tudo roda no navegador.
 
 ## Passo 1: Abra o index.html
  
@@ -19,7 +19,6 @@ Abra o index.html no seu navegador. Ele já vem com uma configuração pronta, e
  
 Essa configuração diz ao Benchy: "compare três algoritmos de ordenação, com arrays de 100, 1000 e 5000 números, em três situações diferentes, repetindo cada teste 5 vezes".
  
-> [!TIP]
 > Se você clicar em outro exemplo e quiser voltar a este, use o botão **Exemplo: ordenação**.
  
 ## Passo 2: Execute o primeiro experimento
