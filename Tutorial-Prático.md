@@ -1,4 +1,4 @@
-# 4 - Tutorial Prático: Meu Primeiro Projeto - como usar
+# 4 - Tutorial Prático: Meu Primeiro Projeto (Benchy)
  
 Nesta etapa você vai criar o seu primeiro experimento no **Benchy**: cadastrar um algoritmo novo e compará-lo com o `bubbleSort` que já vem no projeto. Não precisa instalar nada, nem Node.js. Tudo roda no navegador.
  
