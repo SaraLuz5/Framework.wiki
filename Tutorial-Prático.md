@@ -29,7 +29,6 @@ Clique no botão azul **Executar**.
 - Ao terminar, a seção **2. Resultados (ms)** mostra uma tabela com os tempos.
 Esse exemplo leva menos de 1 segundo na maioria dos computadores.
  
-> [!NOTE]
 > **Resultado esperado:** uma tabela com **27 linhas** (3 algoritmos × 3 tamanhos × 3 tipos de dados). Os números exatos mudam de computador para computador, e isso é normal.
  
 ## Passo 3: Entenda a tabela de resultados
@@ -145,6 +144,6 @@ Ele fica desativado enquanto um teste está rodando. Espere a barra de progresso
 **12. Nada acontece ao carregar o arquivo .json**
 Confira se o arquivo termina em `.json`. Se o conteúdo aparecer no campo mas der erro ao executar, ele provavelmente tem um problema de formato (veja o erro 1).
  
-> [!TIP]
 > Os resultados variam um pouco a cada execução. Feche abas e programas pesados antes de testar, e prefira olhar a **mediana** e rodar mais de uma vez antes de tirar conclusões.
  
+[[voltar|home]]
