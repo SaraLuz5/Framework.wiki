@@ -1,4 +1,4 @@
-# 4 - Tutorial Prático: Meu Primeiro Projeto (Hello World)
+# 4 - Tutorial Prático: Meu Primeiro Projeto (Benchy)
  
 Nesta etapa você vai rodar o seu primeiro experimento no **Benchy** usando a página **`index.html`**. Você não precisa escrever código nem criar arquivos: basta abrir a página, escolher uma configuração e clicar em **Executar**. Não precisa instalar nada. Tudo roda no navegador.
 
@@ -27,6 +27,7 @@ Clique no botão azul **Executar**.
  
 - Durante a execução, o botão fica apagado e a **barra de progresso** ao lado vai enchendo.
 - Ao terminar, a seção **2. Resultados (ms)** mostra uma tabela com os tempos.
+
 Esse exemplo leva menos de 1 segundo na maioria dos computadores.
  
 > **Resultado esperado:** uma tabela com **27 linhas** (3 algoritmos × 3 tamanhos × 3 tipos de dados). Os números exatos mudam de computador para computador, e isso é normal.
@@ -84,9 +85,10 @@ Em vez de digitar a configuração, você pode carregar um arquivo pronto:
 1. Clique em **Carregar arquivo .json**.
 2. Escolha um arquivo, por exemplo `configs/ordenacao.json` ou `configs/buscas.json`, que estão na pasta do projeto.
 3. O conteúdo aparece no campo de texto. Clique em **Executar**.
+
 Isso é útil para guardar seus próprios experimentos: crie um arquivo `.json` com a sua configuração e carregue quando quiser.
  
-## Explicando o código, linha por linha.
+## Explicando o código, linha por linha
  
 | Linha | O que faz |
 |---|---|
