@@ -98,3 +98,5 @@ Resultado esperado (valores ilustrativos):
 _O navegador limita a precisão de `performance.now()` e pode desacelerar abas em segundo plano. Para resultados confiáveis, mantenha a aba em primeiro plano, use tamanhos que levem alguns milissegundos e várias repetições._
 
 [[voltar|home]]
+
+[[Tutorial Prático]]
