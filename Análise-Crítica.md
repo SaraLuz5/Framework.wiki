@@ -46,3 +46,4 @@
  
 O Benchy é simples, organizado e bem validado, e cumpre bem o papel de ferramenta didática. A contagem de operações compensa a imprecisão do cronômetro e mostra por que um algoritmo é mais rápido. O risco principal é passar uma falsa sensação de precisão: os tempos servem para ver a ordem de grandeza, não para afirmar diferenças pequenas.
  
+[[voltar|home]]
