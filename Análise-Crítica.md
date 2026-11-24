@@ -17,6 +17,7 @@
 - **Validação com mensagens claras.** Configurações erradas (problema inexistente, algoritmo de outro problema, tamanho negativo, menos de 2 algoritmos) geram erros que dizem o que corrigir. Isso ajuda iniciantes.
 - **Testes automatizados.** São 29 testes (normais, inválidos e extremos), incluindo contagens exatas (por exemplo, `bubbleSort` em lista invertida faz n(n−1)/2 comparações) e o resultado correto da multiplicação de matrizes.
 - **Didático.** Os tipos de dado (aleatório, ordenado, invertido) deixam visível a diferença entre melhor e pior caso.
+
 ---
  
 ## Pontos fracos
@@ -26,12 +27,13 @@
 - **A "operação" não é universal.** Conta comparações em ordenação e busca, e multiplicações em matrizes. Ela não conta trocas nem acessos à memória, e os números não são comparáveis entre problemas diferentes.
 - **Dados de teste limitados.** O gerador cria só permutações de 1 a n, sem valores repetidos. Nas buscas, `ordenado` e `invertido` não mudam nada, porque a lista é sempre reordenada, e o alvo é sempre o elemento na posição de 75%. As matrizes são montadas a partir desses mesmos números.
 - **Resultados só em tabela.** Não há gráficos, exportação para CSV nem comparação com a curva teórica. Para analisar, é preciso copiar os números manualmente.
-- **Código muito compacto.** Nomes curtos (`g`, `t`, `q`, `l`, `r`) e funções densas.
 - **Dependência da ordem dos scripts e de um objeto global.** O `benchy.js` precisa ser carregado antes das aplicações.
 - **Testes manuais.** É preciso abrir o `testes.html` no navegador, sem execução automática nem integração contínua.
+- **Medição de tempo limitada.** Não há aquecimento (*warm-up*) nem desvio padrão, e o navegador limita a precisão do relógio: operações muito rápidas, como a busca binária, aparecem quase como `0.0000 ms`. Além disso, tudo roda na thread principal, então um algoritmo demorado trava a página.
+
 ---
  
-##  Quando vale a pena usar
+## Quando vale a pena usar
  
 | Vale a pena | Não vale a pena |
 | --- | --- |
