@@ -22,11 +22,8 @@
 ## Pontos fracos
  
 - **Não verifica se o algoritmo está correto durante a execução.** O Benchy só mede. Um algoritmo com bug que não ordena nada pareceria "rápido". Hoje a correção só é testada à parte, no caso das matrizes.
-- **Medição de tempo simples.** Não há aquecimento (*warm-up*) do JIT, desvio padrão nem tratamento de valores atípicos. Com poucas repetições, os resultados oscilam.
-- **Operações muito rápidas ficam imprecisas.** O navegador limita a resolução do `performance.now()`. A busca binária leva microssegundos e aparece quase como `0.0000 ms`. Nesses casos, a contagem de operações é a métrica confiável.
 - **Contagem duplicada no código.** Cada algoritmo tem duas versões, a que é cronometrada e a que é contada. Se alguém alterar uma e esquecer a outra, a contagem deixa de corresponder ao que foi medido. Além disso, o código fica mais longo.
 - **A "operação" não é universal.** Conta comparações em ordenação e busca, e multiplicações em matrizes. Ela não conta trocas nem acessos à memória, e os números não são comparáveis entre problemas diferentes.
-- **Tudo roda na thread principal.** Um algoritmo demorado (por exemplo, `bubbleSort` com n muito grande, ou matrizes grandes) trava a página, e não dá para cancelar. Web Workers resolveriam.
 - **Dados de teste limitados.** O gerador cria só permutações de 1 a n, sem valores repetidos. Nas buscas, `ordenado` e `invertido` não mudam nada, porque a lista é sempre reordenada, e o alvo é sempre o elemento na posição de 75%. As matrizes são montadas a partir desses mesmos números.
 - **Resultados só em tabela.** Não há gráficos, exportação para CSV nem comparação com a curva teórica. Para analisar, é preciso copiar os números manualmente.
 - **Código muito compacto.** Nomes curtos (`g`, `t`, `q`, `l`, `r`) e funções densas.
