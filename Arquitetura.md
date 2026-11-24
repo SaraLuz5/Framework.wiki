@@ -81,4 +81,4 @@ O experimento é descrito em um arquivo, sem mexer no código:
 }
 ```
 
-[[voltar|home]]
+[[voltar|home]] [[ínstalação e setup]]
