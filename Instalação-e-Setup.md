@@ -22,7 +22,7 @@ _O Benchy não depende de nenhum programa além do navegador. Geração de dados
 benchy/
 ├── index.html           ← página principal (abra este arquivo)
 ├── nucleo/benchy.js     ← núcleo: registro, gerador, executor, estatísticas
-├── aplicacoes/          ← ordenacao.js e buscas.js
+├── aplicacoes/          ← ordenacao.js, buscas.js e matrizes.js
 ├── configs/             ← exemplos de experimentos em JSON
 └── testes/              ← testes.html e testes.js
 ```
